@@ -1,1 +1,30 @@
 /Syntax/logging
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 工具/构建缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+.venv/
+venv/
+env/
+
+# 日志
+*.log
+*.log.*
+logs/
+
+# 所有点开头的文件和目录（.gitignore 自身除外）
+.*
+!.gitignore
+
