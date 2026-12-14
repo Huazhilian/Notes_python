@@ -1,5 +1,4 @@
 import socket
-import threading
 
 def handle_client(conn, addr):
     print(f"[NEW CONNECTION] {addr} connected.")
