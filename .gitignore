@@ -22,6 +22,9 @@ env/
 *.log.*
 logs/
 
+# 运行产物（各脚本/笔记同级的 output/ 目录）
+output/
+
 # 所有点开头的文件和目录（.gitignore 自身除外）
 .*
 !.gitignore
